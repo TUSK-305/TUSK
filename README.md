@@ -40,15 +40,18 @@ After reading, press **Enter**: TUSK **deletes the report and returns to the men
 
 ## 🐉 Kali Linux
 ```bash
-unzip TUSK.zip && cd TUSK
+git clone https://github.com/TUSK-305/TUSK.git
+cd TUSK
 chmod +x install.sh && ./install.sh
 sudo tusk
 ```
+Update later with `cd TUSK && git pull`.
 
 ## 🪟 Windows
 1. Install Python 3 from python.org and tick **"Add Python to PATH"**.
-2. Double-click **`install.bat`** (once).
-3. Double-click **`TUSK.bat`**. It asks for Administrator rights so it can see everything.
+2. Download this repo (**Code → Download ZIP**) and extract it.
+3. Double-click **`install.bat`** (once).
+4. Double-click **`TUSK.bat`**. It asks for Administrator rights so it can see everything.
 
 ## ⌨️ Command line
 ```bash
